@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小猫助手</title>
+    <!-- 引入极简CSS框架 Pico.css，让网页瞬间变好看 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <style>
+        /* 这里可以微调样式 */
+        header { padding: 40px 0; text-align: center; }
+        .download-btn { font-size: 1.2rem; padding: 15px 30px; font-weight: bold; }
+        .screenshot { border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部导航与介绍 -->
+    <header class="container">
+        <hgroup>
+            <h1>My Super Tool</h1> <!-- 小猫助手1.0 -->
+            <h2>由哈吉米独家出品。</h2> <!-- 哈吉米出品 -->
+        </hgroup>
+        <br>
+        <!-- 下载按钮 -->
+        <a href="./小猫8字助手(1).zip" role="button" class="download-btn" download>
+    立即下载小猫助手
+        </a>
+        <p><small>支持 Windows 10/11 </small></p>
+    </header>
+
+    <!-- 软件详情 -->
+    <main class="container">
+        <article>
+            <header>软件功能介绍</header>
+            <p>在这里写一段话介绍你的软件是做什么的，为什么大家需要下载它。</p>
+            <ul>
+                <li>✅ 核心功能一：比如自动办公</li>
+                <li>✅ 核心功能二：比如一键清理</li>
+                <li>✅ 核心功能三：完全免费无广告</li>
+            </ul>
+        </article>
+
+        <!-- 截图区域 (可选，如果没有截图可以删掉这一段) -->
+        <article>
+            <header>软件截图</header>
+            <!-- 把你的截图放在文件夹里，名字叫 demo.png，或者修改下面的 src -->
+            <img src="https://via.placeholder.com/800x400?text=软件运行截图" alt="软件截图" class="screenshot">
+        </article>
+    </main>
+
+    <!-- 底部版权 -->
+    <footer class="container" style="text-align: center;">
+        <small>Copyright © 2024. 由我开发的程序.</small>
+    </footer>
+
+</body>
+</html>
